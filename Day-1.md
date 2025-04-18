@@ -1,2 +1,3 @@
-# day 1
-where do i begin, after my initial confusion at the name scheme, i still think i will be able to form some type of working solution/product to a given prompt with the resources available(the whole wide web) and the time given(plenty). my initial actions consisted of researching what a hackathon was, which was where i learned of its duplicitous name. hacking away lines of code. sneaky sneaky. after realizing what i had gotten myself into i began to think of how best to learn some skills needed to perform these tasks. Enter Gemini. i refuse to Vibe code or whatever, but ai has been a good source to quickly receive specific and mostly accurate advice in software. i submitted a prompt explaining the situation and it responded with a roadmap of how i could at least attempt to create a working solution.
+#18APR25
+I think today we can finalize some of the project planning/ idea portions and break into divying up coding assignments to actually get started. i plan to browse similar websites and find templates that seem professional and doable for our current team of two.
+-Jake R 20:13
